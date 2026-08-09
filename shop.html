@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop the catalogue — Shuchi Cleaning Supplies & Accessories</title>
+<meta name="description" content="Browse the full Shuchi catalogue: dish soap, dish washer gel, phenyl, floor cleaner, multi surface cleaner, toilet cleaner, hand wash, mops, brooms and refills.">
+<link rel="icon" type="image/png" href="assets/images/logo.png">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="shop">
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <img src="assets/images/logo.png" alt="Shuchi logo">
+      <span class="brand-word"><b>SHUCHI</b><span>Cleaner Home &middot; Better Life</span></span>
+    </a>
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html" aria-current="page">Shop</a>
+      <a href="about.html">About</a>
+      <a href="brochure.html">Brochure</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn-secondary">Find a stockist</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main>
+  <div class="container page-head">
+    <div class="eyebrow">Catalogue</div>
+    <h1>Everything we make</h1>
+    <p class="lead">Cleaning solutions and tools for every room — filter by category or sort to find what you need.</p>
+  </div>
+
+  <div class="container section--tight">
+    <div class="shop-layout">
+      <aside class="filters">
+        <h6>Category</h6>
+        <div class="filter-list" id="category-filters"></div>
+      </aside>
+
+      <div>
+        <div class="toolbar">
+          <div class="result" id="result-label"></div>
+          <div style="display:flex;align-items:center;gap:10px">
+            <label for="sort-select" style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted)">Sort</label>
+            <select id="sort-select" class="select">
+              <option value="featured">Featured</option>
+              <option value="name">Name — A to Z</option>
+            </select>
+          </div>
+        </div>
+        <div class="product-grid" id="shop-grid"></div>
+        <div id="no-results" style="display:none;text-align:center;padding:48px;border:1px solid var(--divider);border-radius:12px;margin-top:20px">
+          <p style="color:var(--text-muted)">Nothing matches that filter.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="brand-word"><b>SHUCHI</b></div>
+      <p>Powerful cleaning, safe for your home. Cleaning supplies & accessories for everyday Indian homes, based in Basavangudi, Bengaluru.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="YouTube">yt</a>
+      </div>
+    </div>
+    <div>
+      <h6>Catalogue</h6>
+      <ul>
+        <li><a href="shop.html">All products</a></li>
+        <li><a href="shop.html?cat=Cleaning%20Solutions">Cleaning Solutions</a></li>
+        <li><a href="shop.html?cat=Cleaning%20Tools%20%26%20Accessories">Tools &amp; Accessories</a></li>
+      </ul>
+    </div>
+    <div>
+      <h6>Company</h6>
+      <ul>
+        <li><a href="about.html">About Shuchi</a></li>
+        <li><a href="brochure.html">Brochure</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h6>Get in touch</h6>
+      <ul>
+        <li>Basavangudi, Bengaluru, Karnataka</li>
+        <li><a href="tel:+918001234567">1800-123-4567</a></li>
+        <li><a href="mailto:info@shuchi.in">info@shuchi.in</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; 2026 Shuchi Hygiene Solutions Pvt. Ltd.</span>
+    <span>Basavangudi, Bengaluru — Clean Today, Green Tomorrow</span>
+  </div>
+</footer>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
